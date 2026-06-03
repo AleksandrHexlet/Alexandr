@@ -1,21 +1,21 @@
 package com.javarush.alexandr.controller;
 
 import com.javarush.alexandr.dto.BenchmarkResponse;
-import com.javarush.alexandr.service.BenchmarkService;
+import com.javarush.alexandr.service.WorldService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class BenchmarkController {
 
-    private final BenchmarkService benchmarkService;
+    private final WorldService worldService;
 
-    public BenchmarkController(BenchmarkService benchmarkService) {
-        this.benchmarkService = benchmarkService;
+    public BenchmarkController(WorldService worldService) {
+        this.worldService = worldService;
     }
 
     @GetMapping("/benchmark")
     public BenchmarkResponse benchmark() {
-        return benchmarkService.loadToRedisAndMeasure();
+        return worldService.benchmark();
     }
 }

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="001-insert-country" author="alexandr">
+        <insert schemaName="world" tableName="country">
+            <column name="country_code" value="RUS"/>
+            <column name="name" value="Russia"/>
+            <column name="continent" valueNumeric="1"/>
+            <column name="region" value="Eastern Europe"/>
+            <column name="surface_area" valueNumeric="17098242"/>
+            <column name="indep_year" valueNumeric="1991"/>
+            <column name="population" valueNumeric="146000000"/>
+            <column name="life_expectancy" valueNumeric="72.5"/>
+            <column name="gnp" valueNumeric="1700000"/>
+            <column name="gnp_old" valueNumeric="1600000"/>
+            <column name="local_name" value="Россия"/>
+            <column name="government_form" value="Republic"/>
+            <column name="head_of_state" value="President"/>
+            <column name="capital" valueNumeric="1"/>
+            <column name="code_2" value="RU"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>

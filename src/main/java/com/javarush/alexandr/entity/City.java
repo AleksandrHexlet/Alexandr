@@ -26,7 +26,7 @@ public class City {
     @Column(name = "name", nullable = false)
     private String name;
 
-    @Column(name = "country_code", nullable = false, columnDefinition = "char(3)")
+    @Column(name = "country_code", nullable = false, length = 3)
     private String countryCode;
 
     @Column(name = "district")

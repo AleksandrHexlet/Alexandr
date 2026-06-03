@@ -20,7 +20,7 @@ import java.math.BigDecimal;
 public class Country {
 
     @Id
-    @Column(name = "country_code", nullable = false, columnDefinition = "char(3)")
+    @Column(name = "country_code", nullable = false, length = 3)
     private String countryCode;
 
     @Column(name = "name", nullable = false)
@@ -62,6 +62,6 @@ public class Country {
     @Column(name = "capital")
     private Integer capital;
 
-    @Column(name = "code_2", nullable = false, columnDefinition = "char(2)")
+    @Column(name = "code_2", nullable = false, length = 2)
     private String code2;
 }

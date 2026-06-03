@@ -17,10 +17,10 @@ import java.util.Objects;
 @AllArgsConstructor
 public class CountryLanguageId implements Serializable {
 
-    @Column(name = "country_code", nullable = false, columnDefinition = "char(3)")
+    @Column(name = "country_code", nullable = false, length = 3)
     private String countryCode;
 
-    @Column(name = "language", nullable = false, columnDefinition = "varchar(30)")
+    @Column(name = "language", nullable = false, length = 30)
     private String language;
 
     @Override

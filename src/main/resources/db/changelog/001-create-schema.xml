@@ -13,7 +13,7 @@
 
     <changeSet id="002-create-country" author="alexandr">
         <createTable schemaName="world" tableName="country">
-            <column name="country_code" type="char(3)">
+            <column name="country_code" type="varchar(3)">
                 <constraints primaryKey="true" nullable="false"/>
             </column>
             <column name="name" type="varchar(52)">
@@ -35,7 +35,7 @@
             <column name="government_form" type="varchar(45)"/>
             <column name="head_of_state" type="varchar(60)"/>
             <column name="capital" type="integer"/>
-            <column name="code_2" type="char(2)">
+            <column name="code_2" type="varchar(2)">
                 <constraints nullable="false"/>
             </column>
         </createTable>
@@ -49,7 +49,7 @@
             <column name="name" type="varchar(35)">
                 <constraints nullable="false"/>
             </column>
-            <column name="country_code" type="char(3)">
+            <column name="country_code" type="varchar(3)">
                 <constraints nullable="false"/>
             </column>
             <column name="district" type="varchar(20)"/>
@@ -59,7 +59,7 @@
 
     <changeSet id="004-create-countrylanguage" author="alexandr">
         <createTable schemaName="world" tableName="countrylanguage">
-            <column name="country_code" type="char(3)">
+            <column name="country_code" type="varchar(3)">
                 <constraints nullable="false"/>
             </column>
             <column name="language" type="varchar(30)">

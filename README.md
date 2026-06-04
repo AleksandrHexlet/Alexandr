@@ -2,13 +2,13 @@
 ## Ветки Git
 
 - **`master`** — чистая, только релизы
-- **`dev`** — активная разработка
-
+- **`dev`** — старая версия разработки
+- **`refactor/optimization*`** — активная разработка
 ### Работа с ветками
 
 ```powershell
 # Начать работу
-git checkout dev
+git checkout refactor/optimization
 git pull
 
 # Завершить работу
@@ -26,7 +26,7 @@ git merge dev
 git push
 ```
 
-## Тестирование
+## Начало работы
 
 ```powershell
 # Удалить контейнеры в docker
@@ -41,8 +41,6 @@ mvn clean package
 # Запустить приложение
 mvn spring-boot:run   
 ```
-
-Тесты используют **H2 в памяти** (автоматически).
 
 ## liquibase
 

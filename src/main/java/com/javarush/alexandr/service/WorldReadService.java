@@ -1,19 +1,17 @@
 package com.javarush.alexandr.service;
 
 import com.javarush.alexandr.dto.CityCountryRow;
+import lombok.RequiredArgsConstructor;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 
 @Service
+@RequiredArgsConstructor
 public class WorldReadService {
 
     private final JdbcTemplate jdbcTemplate;
-
-    public WorldReadService(JdbcTemplate jdbcTemplate) {
-        this.jdbcTemplate = jdbcTemplate;
-    }
 
     public List<CityCountryRow> readBatch(int offset, int limit) {
         String sql = """

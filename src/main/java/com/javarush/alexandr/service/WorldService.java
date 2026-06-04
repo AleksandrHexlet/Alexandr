@@ -4,6 +4,7 @@ import com.javarush.alexandr.dto.BenchmarkResponse;
 import com.javarush.alexandr.dto.CityCountryRow;
 import com.javarush.alexandr.redis.CityCountry;
 import com.javarush.alexandr.redis.Language;
+import lombok.RequiredArgsConstructor;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Service;
 
@@ -13,17 +14,13 @@ import java.util.List;
 import java.util.Map;
 
 @Service
+@RequiredArgsConstructor
 public class WorldService {
 
     private static final String REDIS_KEY = "world:prepared-data";
 
     private final WorldReadService worldReadService;
     private final RedisTemplate<String, Object> redisTemplate;
-
-    public WorldService(WorldReadService worldReadService, RedisTemplate<String, Object> redisTemplate) {
-        this.worldReadService = worldReadService;
-        this.redisTemplate = redisTemplate;
-    }
 
     public void warmUpRedis() {
         int offset = 0;
